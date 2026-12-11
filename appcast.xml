@@ -3,37 +3,50 @@
     <channel>
         <title>SupaSidebar Updates</title>
         <item>
-            <title>Version 1.8.0-beta.3</title>
+            <title>Version 1.8.0-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Tue, 01 Dec 2026 15:18:00 +0530</pubDate>
-            <sparkle:version>73</sparkle:version>
-            <sparkle:shortVersionString>1.8.0-beta.3</sparkle:shortVersionString>
+            <pubDate>Fri, 11 Dec 2026 16:00:00 +0530</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.8.0-beta.4</sparkle:shortVersionString>
             <description><![CDATA[
-<h1 id="supasidebar-1.8.0-beta.3">SupaSidebar 1.8.0-beta.3</h1>
-<h2 id="whats-new">What’s New</h2>
+<h1 id="supasidebar-1.8.0-beta.4">SupaSidebar 1.8.0-beta.4</h1>
+<h2 id="improvements">Improvements</h2>
 <ul>
-<li><strong>Attached Motion</strong> - The sidebar now moves right beside your browser while you drag it, on by default and changeable in Appearance, Motion.</li>
-<li><strong>Incognito Tabs Stay Private</strong> - Incognito windows show in Live Tabs under their own heading, and their tabs are never saved or added to Recents.</li>
+<li><strong>SupaView, Tab Switcher and Archived Tabs for Everyone</strong> - All three now work on every Mac, with no paid plan or trial needed.</li>
+<li><strong>SupaView and Tab Switcher Have Their Own Switches</strong> - Turn each one on from its own settings page.</li>
+<li><strong>Every Permission in Permission Status</strong> - System Events, Files &amp; Folders and Full Disk Access now show with their macOS 27 names, in sections that open and close.</li>
+<li><strong>Links Open on This Desktop</strong> - Links now open in a window on your current Desktop, or a new one, instead of un-minimizing an old window, now in Opera and Firefox too.</li>
 </ul>
 <h2 id="bug-fixes">Bug Fixes</h2>
 <ul>
-<li>Smart Attach now follows your browser smoothly while you drag it, instead of stopping and jumping.</li>
-<li>The sidebar no longer jumps when you start dragging a browser right after switching to it.</li>
-<li>Scrolling a big Space with many open folders no longer freezes the sidebar.</li>
-<li>SupaSidebar no longer freezes for seconds at launch or when a browser window is slow to answer.</li>
-<li>Deleting a Space or closing tabs from a menu no longer freezes the sidebar while the alert is open.</li>
-<li>Closing a tab from Live Tabs or a saved row’s minus now closes that page, not the tab that moved into its spot.</li>
-<li>Dragging several selected tabs into the pinned row now pins all of them instead of just one.</li>
-<li>Live Tabs now shows tabs from every open Orion profile, and links open in the profile you’re using.</li>
-<li>The Floating Button can now be dragged out of the corner again on macOS 27.</li>
-<li>A pasted or chosen custom icon now keeps its shape instead of being stretched to a square.</li>
-<li>The local settings API now rejects a wrong value and lists the valid ones instead of saving it.</li>
+<li>Live Tabs now shows your Brave tabs when Brave has many tabs open, instead of staying empty.</li>
+<li>Chrome, Dia, Orion and Norton tabs now load faster, without false “not responding” notices.</li>
+<li>The “isn’t responding” notice now shows only after a second check confirms the browser is really stuck.</li>
+<li>Live Tabs no longer stays on “Waiting for tabs” when macOS never answers a permission check.</li>
+<li>While macOS is still asking for access to a browser, Live Tabs now says so instead of claiming the browser isn’t responding.</li>
+<li>With browser access turned off, Live Tabs now names the browser and offers Open System Settings instead of an empty list.</li>
+<li>Clicking a Live Tab now brings forward the window that holds it, instead of another window of the same browser.</li>
+<li>Switching Spaces no longer brings your Brave windows to the front one by one or opens a second window.</li>
+<li>Switching Spaces now freezes far less when a browser is slow to answer.</li>
+<li>A Space linked to a browser profile now says Needs permission when macOS 27 blocks that browser’s data, instead of Connected.</li>
+<li>Auto switch now moves the sidebar to the Space linked to the Chrome profile you clicked, instead of the one for all of Chrome.</li>
+<li>The sidebar now opens in about a second while a browser is stuck, instead of waiting up to 9 seconds.</li>
+<li>A tab dropped onto a folder now saves in that folder, at the spot you dropped it, instead of in Unfiled.</li>
+<li>SupaSidebar no longer freezes at launch or during license checks while macOS reads its keychain.</li>
+<li>The license window now shows Loading at launch instead of briefly showing the free plan.</li>
+<li>SupaSidebar no longer freezes at launch while it opens your browser history files.</li>
+<li>The Glass sidebar now narrows again after you widen it on macOS 27.</li>
+</ul>
+<h2 id="performance">Performance</h2>
+<ul>
+<li><strong>Faster Command Panel Typing</strong> - Results now keep up as you type, with no lag on the first words.</li>
+<li><strong>Faster Orion Profiles</strong> - Orion with several profiles now loads its tabs faster, since one slow profile no longer holds up the others.</li>
 </ul>
             ]]></description>
             <enclosure
-                url="https://github.com/auspy/supasidebar-updates/releases/download/v1.8.0-beta.3/supasidebar_v1.8.0-beta.3.zip"
-                sparkle:edSignature="uJQxQae31DmEyPS9B3vaL08Q2iEVzT6x4ojsjeU6sy9l17TUVVVWVXXFZqp6l3jQsyCI+BwIybndEtMJnUQOAw=="
-                length="36659075"
+                url="https://github.com/auspy/supasidebar-updates/releases/download/v1.8.0-beta.4/supasidebar_v1.8.0-beta.4.zip"
+                sparkle:edSignature="DytTCzvxWHGHmujTJQT9Yn4vdS73eV/DgmT5KU8Yi7KcM2ZnPSCN5p0RXeV2ko221YxJefUYiUBANV7RXIKaBw=="
+                length="36061573"
                 type="application/octet-stream"/>
         </item>
         <item>
