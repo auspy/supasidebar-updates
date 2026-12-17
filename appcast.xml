@@ -3,6 +3,96 @@
     <channel>
         <title>SupaSidebar Updates</title>
         <item>
+            <title>Version 1.8.0</title>
+            <pubDate>Fri, 18 Dec 2026 00:23:00 +0530</pubDate>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <description><![CDATA[
+<h1 id="supasidebar-1.8.0">SupaSidebar 1.8.0</h1>
+<p>SupaSidebar 1.8.0 makes SupaView, Tab Switcher and Archived Tabs free for everyone, adds Opera support and Dia profiles, tells you when a browser stops answering, and loads Live Tabs much faster.</p>
+<h2 id="whats-new">What’s New</h2>
+<ul>
+<li><strong>SupaView, Tab Switcher and Archived Tabs for Everyone</strong> - All three now work on every Mac, with no paid plan or trial needed.</li>
+<li><strong>Not Responding Notice</strong> - When a browser stops answering, Live Tabs says so after a second check, keeps its last tabs dimmed and offers Try again.</li>
+<li><strong>Live Tabs Says What’s Missing</strong> - While macOS asks for access, or access is off, Live Tabs names the browser and offers the fix instead of an empty list.</li>
+<li><strong>Try Again for a Frozen Browser</strong> - Switching to a profile Space whose browser is frozen leaves its windows alone and offers Try again.</li>
+<li><strong>Blocked Profiles on macOS 27</strong> - When macOS 27 blocks Chrome, Brave, Edge or Firefox data, profiles stay in the picker and linked Spaces say Needs permission.</li>
+<li><strong>Opera Support</strong> - Opera, Opera GX and Opera Air now work with Live Tabs, Recents, linked Spaces and opening links.</li>
+<li><strong>Dia Profiles</strong> - Link Spaces to Dia profiles and open links in the Dia profile you pick.</li>
+<li><strong>Crest in Labs</strong> - Turn on Crest Browser in Labs to open links and Spaces in Crest and save the page you’re on.</li>
+<li><strong>Incognito Tabs Stay Private</strong> - Incognito windows show in Live Tabs under their own heading, and their tabs are never saved or added to Recents.</li>
+<li><strong>Attached Motion</strong> - The sidebar now moves right beside your browser while you drag it, on by default and changeable in Appearance, Motion.</li>
+<li><strong>Make Room for Stage Manager</strong> - With Stage Manager on, the sidebar keeps clear of the recent apps strip, and a tip offers to turn off that edge’s trigger.</li>
+<li><strong>Smarter Air Traffic Control Routes</strong> - Routes can now match a whole domain, a regular expression or the app you clicked the link in, and can skip SupaView.</li>
+<li><strong>Test a Link</strong> - Paste a link into Air Traffic Control to see which route opens it, and a toast names the route when it fires.</li>
+<li><strong>SupaView Address Bar</strong> - Click a SupaView page’s title or press ⌘L to search or go to any page right in SupaView, and copy its link with ⌘⇧C.</li>
+<li><strong>Undo After Saving a Page</strong> - The Page Saved toast now has Undo, and clicking a filled Live Tabs star removes the page, also with Undo.</li>
+<li><strong>Prevent Overlap Says Why</strong> - When the sidebar can’t clear your browser, a card names the cause and offers Try again and How to fix.</li>
+<li><strong>Permission Warnings in the Sidebar</strong> - The sidebar now warns when Accessibility or a browser’s access is off for a feature you use, with Fix right there.</li>
+<li><strong>Freeze Note</strong> - After SupaSidebar freezes for 10 seconds or more, a note says for how long and which browser held it up.</li>
+<li><strong>Update Can’t Install</strong> - When SupaSidebar runs from a folder that blocks updates, a card offers to move it to Applications.</li>
+<li><strong>Numpad Keys Switch Spaces</strong> - ⌘⌃ with numpad 1-9 now jumps to Spaces 1-9, like the number row, with a Use Numpad Keys switch.</li>
+<li><strong>Use Icon Services</strong> - A new switch in About, Privacy stops icon lookups through DuckDuckGo and Google, for networks that block them.</li>
+</ul>
+<h2 id="improvements">Improvements</h2>
+<ul>
+<li><strong>SupaView and Tab Switcher Have Their Own Switches</strong> - SupaView turns on at the top of its own page, and Tab Switcher on Browser keys.</li>
+<li><strong>Every Permission in Permission Status</strong> - System Events, Files &amp; Folders and Full Disk Access now show with their macOS 27 names, in sections that open and close.</li>
+<li><strong>Links Open on This Desktop</strong> - Links now open in a window on your current Desktop, or a new one, instead of un-minimizing an old window.</li>
+<li><strong>Open All in One Profile Window</strong> - In a Space linked to a browser profile, Open All puts every page in one window of that profile.</li>
+<li><strong>New Windows Use the Linked Profile</strong> - Open in New Window and ⌘N now open in the Space’s linked profile, and the menu names it.</li>
+<li><strong>One Look for Every Notice</strong> - Sidebar notices now share one readable card, stack at the bottom with Clear all, and show a countdown ring.</li>
+<li><strong>Turn Notices Off in Settings</strong> - General, Notifications now lists each sidebar notice with its own switch.</li>
+<li><strong>Switch Note Says Why</strong> - After an automatic Space switch, the note names the Space and the browser or profile it’s linked to.</li>
+<li><strong>Note When Every Tab Is Saved</strong> - With saved tabs hidden, Live Tabs now says when every open tab is already saved and offers Show.</li>
+<li><strong>Simpler Route Editor</strong> - The Air Traffic Control route editor now reads as one sentence, with an example for each match type.</li>
+<li><strong>Open in Says Why</strong> - SupaView’s Open in button now names the browser and profile it will use and why.</li>
+<li><strong>Clearer Free Plan Screen</strong> - When a trial ends, the license screen now says you can keep using SupaSidebar without a license key.</li>
+<li><strong>Help With Blocked Imports on macOS 27</strong> - When macOS 27 blocks a browser import during setup, onboarding now points to the Files &amp; Folders switch.</li>
+</ul>
+<h2 id="bug-fixes">Bug Fixes</h2>
+<ul>
+<li>Links on a SupaView page that ask for a new tab, like in Gmail, X or Slack, now open right in SupaView instead of doing nothing or jumping to your browser. ⌘-click a link to open it in your browser.</li>
+<li>Live Tabs now shows your Brave and Vivaldi tabs when they have hundreds of tabs open, instead of staying empty.</li>
+<li>Clicking a Live Tab now brings forward the window that holds it, instead of another window of the same browser.</li>
+<li>Switching Spaces no longer brings your Brave windows to the front one by one or opens a second window.</li>
+<li>Auto switch now moves the sidebar to the Space linked to the Chrome profile you clicked, instead of the one for all of Chrome.</li>
+<li>Live Tabs now shows tabs from every open Orion profile, and links open in the profile you’re using.</li>
+<li>Live Tabs no longer goes empty with a slow Safari, and auto-hide no longer stops after Safari freezes.</li>
+<li>The Command Panel no longer gets stuck as a thin strip on macOS 26 and 27.</li>
+<li>A Command Panel search in a Safari profile now opens in the window in front instead of one behind it.</li>
+<li>Opening a SupaView page in your browser now keeps its sign-in, so logins no longer break.</li>
+<li>Smart Attach now follows your browser smoothly while you drag it, instead of stopping and jumping.</li>
+<li>The sidebar now stays below the menu bar after a relaunch or a resize when Draggable Sidebar is on.</li>
+<li>Prevent Overlap, Smart Attach and tiling no longer stop working while VLC or another app keeps a screen-sized window open.</li>
+<li>Edit Space now saves a changed linked profile, so links, Live Tabs and window switching follow it.</li>
+<li>A tab dropped onto a folder now saves in that folder, at the spot you dropped it, instead of in Unfiled.</li>
+<li>Dragging several selected tabs into the pinned row now pins all of them instead of just one.</li>
+<li>Closing a tab from Live Tabs or a saved row’s minus now closes that page, not the tab that moved into its spot.</li>
+<li>A Save Page that fails no longer gets saved anyway by your next change.</li>
+<li>SupaSidebar no longer freezes at launch while reading its keychain or browser history, or for seconds on a Mac short on memory.</li>
+<li>Switching to SupaSidebar with Settings open, or deleting a Space from a menu, no longer freezes it.</li>
+<li>The Glass sidebar now narrows again after you widen it on macOS 27.</li>
+<li>The Floating Button can now be dragged out of the corner again on macOS 27.</li>
+</ul>
+<h2 id="performance">Performance</h2>
+<ul>
+<li><strong>Faster Live Tabs</strong> - Brave, Chrome, Edge and Vivaldi now load hundreds of tabs in under a second, and Safari 150 tabs too.</li>
+<li><strong>Instant Command Panel</strong> - The Command Panel now opens in about 40 ms, down from about 230 ms, and closes instantly.</li>
+<li><strong>Faster Command Panel Typing</strong> - Results now keep up as you type, with no lag on the first words.</li>
+<li><strong>Faster Current-Tab Highlight</strong> - The sidebar now marks the tab you switch to in about 60 ms, down from about 250 ms.</li>
+<li><strong>No Stalls From a Slow Browser</strong> - A browser that stops responding no longer holds up Smart Attach, auto-hide, Space switching or showing the sidebar.</li>
+<li><strong>Smoother Folders</strong> - Dragging, moving and scrolling in a Space with many folders now takes far less work.</li>
+<li><strong>Browser Icons Load in the Background</strong> - The first sidebar open no longer waits for browser icons to load from disk.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/auspy/supasidebar-updates/releases/download/v1.8.0/supasidebar_v1.8.0.zip"
+                sparkle:edSignature="QGXIsav8d5OSwZ0tpyaLQBZK7tk/IPd0uUSfVwX8hRSw90Xidnc5a4MXFa/zQ5R/UtgYtnCI8wfI8o3zrU2uAQ=="
+                length="36060360"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.8.0-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Fri, 11 Dec 2026 16:00:00 +0530</pubDate>
@@ -47,42 +137,6 @@
                 url="https://github.com/auspy/supasidebar-updates/releases/download/v1.8.0-beta.4/supasidebar_v1.8.0-beta.4.zip"
                 sparkle:edSignature="DytTCzvxWHGHmujTJQT9Yn4vdS73eV/DgmT5KU8Yi7KcM2ZnPSCN5p0RXeV2ko221YxJefUYiUBANV7RXIKaBw=="
                 length="36061573"
-                type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>Version 1.7.1</title>
-            <pubDate>Wed, 11 Nov 2026 21:23:00 +0530</pubDate>
-            <sparkle:version>70</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
-            <description><![CDATA[
-<h1 id="supasidebar-1.7.1">SupaSidebar 1.7.1</h1>
-<p>SupaSidebar 1.7.1 brings linked profile windows to the front, keeps Live Tabs steady as you close tabs, lets Hover Delay reach 0s, and locks the MCP connection with an access key.</p>
-<h2 id="improvements">Improvements</h2>
-<ul>
-<li><strong>Hover Delay Down to 0s</strong> - Set Hover Delay to 0s and the sidebar appears the moment your cursor reaches the screen edge.</li>
-<li><strong>Room Past the Last Live Tab</strong> - Live Tabs now scrolls a little past the last tab, so it no longer sits against the bottom bar.</li>
-<li><strong>Clearer Linked Profile Loading</strong> - Live Tabs now says when it’s opening a window or loading its tabs, and why a list is empty.</li>
-<li><strong>Onboarding Built Around Your Browser</strong> - New users get ⌃Tab on its own screen, and the Command Panel and browser keys screens show what each one replaces.</li>
-</ul>
-<h2 id="bug-fixes">Bug Fixes</h2>
-<ul>
-<li>Grant Access now adds SupaSidebar to the Accessibility list, so you no longer have to add it with +.</li>
-<li>Switching to a Space linked to a closed browser profile now brings its new window to the front and loads its tabs.</li>
-<li>Clicking another browser after closing a linked profile’s window now switches to that browser’s Space.</li>
-<li>Closing a linked profile’s window with ⌘W now brings the sidebar back and switches to the Space of the window behind it.</li>
-<li>Closing Live Tabs at the end of a scrolled list now slides the next tab under your pointer instead of the one above it.</li>
-<li>With Stage Manager on, clicking a Live Tab in a minimized window now brings that window to the front.</li>
-<li>Websites can no longer send commands to SupaSidebar’s MCP connection, which now requires a private access key.</li>
-</ul>
-<h2 id="notes">Notes</h2>
-<ul>
-<li>If an AI app reaches SupaSidebar through MCP, update supasidebar-mcp to 0.2.4 or later, since older versions can no longer connect.</li>
-</ul>
-            ]]></description>
-            <enclosure
-                url="https://github.com/auspy/supasidebar-updates/releases/download/v1.7.1/supasidebar_v1.7.1.zip"
-                sparkle:edSignature="rkF49nbj9gbBbZu3VzMV4kvnNkQrfrnz6uU20cXNgsHAXcyAzEyxUmk/T2czVIgp31NloCkhBXBs/BFu2wSxCg=="
-                length="35099308"
                 type="application/octet-stream"/>
         </item>
     </channel>
